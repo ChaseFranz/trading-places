@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" role="img" aria-labelledby="dt dd" font-family="Segoe UI, system-ui, sans-serif">
+<title id="dt">A step is a quarter turn of what sets the two apart</title>
+<desc id="dd">A dial with four places. At the top: the first thing leans to yes, the second is at even odds. One step on, at the right: neither leans more than the other, but 2 asked of the first agrees with 3 asked of the second. Two steps on, at the bottom: the second leans and the first is at even odds. Three steps on, at the left: 3 asked of the first agrees with 2 asked of the second.</desc>
+<rect width="700" height="330" fill="#fbfcfd"/>
+<circle cx="350" cy="165" r="82" fill="#eef2f6" stroke="#17202b" stroke-width="1.5"/>
+<g stroke="#17202b" stroke-width="1.5"><path d="M350 83v10M432 165h-10M350 247v-10M268 165h10"/></g>
+<path d="M350 165V97" stroke="#17202b" stroke-width="5" stroke-linecap="round"/>
+<path d="M350 165h62" stroke="#2f6fb3" stroke-width="5" stroke-linecap="round"/>
+<path d="M356 117a49 49 0 0 1 41 38" fill="none" stroke="#2f6fb3" stroke-width="2"/>
+<path d="M399 163l-8-9 11-3z" fill="#2f6fb3"/>
+<circle cx="350" cy="165" r="6" fill="#17202b"/>
+<text x="414" y="106" font-size="13" fill="#235a94">one step</text>
+<g font-size="15" fill="#17202b">
+<g text-anchor="middle"><text x="350" y="30" font-weight="600">at the start</text><text x="350" y="50">the first leans to yes on question 1,</text><text x="350" y="69">the second does not lean</text></g>
+<g><text x="450" y="146" font-weight="600">after one step</text><text x="450" y="166">both lean alike by half,</text><text x="450" y="185">and 2 asked of the first agrees</text><text x="450" y="204">with 3 asked of the second</text></g>
+<g text-anchor="middle"><text x="350" y="277" font-weight="600">after two steps: traded</text><text x="350" y="297">the second leans to yes on question 1,</text><text x="350" y="316">the first does not lean</text></g>
+<g text-anchor="end"><text x="250" y="146" font-weight="600">after three steps</text><text x="250" y="166">both lean alike by half,</text><text x="250" y="185">and 3 asked of the first agrees</text><text x="250" y="204">with 2 asked of the second</text></g>
+</g>
+</svg>

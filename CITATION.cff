@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: Trading places in two equal steps
+message: If you use this work, please cite it as below.
+type: software
+authors:
+  - family-names: Franz
+    given-names: Chase
+abstract: >-
+  Any two things can trade places in two equal steps, whatever else there is, and in each step what the one
+  gains the other loses. A paper and a proof in Lean 4 that just the finite-dimensional quantum systems meet
+  this, if tomographic locality, linear steps, an endless supply of systems and some smaller items are put in.
+  Text, definitions and proofs were written by Claude, an AI system made by Anthropic, in work directed by
+  the author. No person has checked them yet, and they have not been peer reviewed. The text is under
+  CC BY 4.0, the proofs and programs are under Apache 2.0.
+date-released: "2026-12-29"
+repository-code: "https://github.com/ChaseFranz/trading-places"
