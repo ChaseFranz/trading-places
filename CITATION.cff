@@ -12,5 +12,5 @@ abstract: >-
   Text, definitions and proofs were written by Claude, an AI system made by Anthropic, in work directed by
   the author. No person has checked them yet, and they have not been peer reviewed. The text is under
   CC BY 4.0, the proofs and programs are under Apache 2.0.
-date-released: "2026-12-29"
+date-released: "2026-12-30"
 repository-code: "https://github.com/ChaseFranz/trading-places"

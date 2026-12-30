@@ -308,8 +308,8 @@ def NoFixedNumberIsEnough : Prop :=
     TradeInTwoSteps W ∧ GainIsLoss W ∧ MoreThanOneWay W ∧
       (∀ (n : ℕ) (w : Row (Fin 4) n), WithNoMoreThan W m n w → ByChance w) ∧ ¬QuantumOneByOne W
 
-/-- **What can come about if there is never a group of more than two.** How many things are used in all is
-not counted. -/
+/-- **What can come about in groups of at most two.** We count neither how many things are used in all
+nor how many other groups wait while one is made ready. -/
 inductive TwoAtATime (W : Beginning Q) : (n : ℕ) → Row Q n → Prop
   | there {n : ℕ} {w : Row Q n} (h : w ∈ W.groups n) (hk : n ≤ 2) : TwoAtATime W n w
   | beside {n m : ℕ} {w : Row Q n} {v : Row Q m} (hw : TwoAtATime W n w) (hv : TwoAtATime W m v)
@@ -322,10 +322,10 @@ inductive TwoAtATime (W : Beginning Q) : (n : ℕ) → Row Q n → Prop
       (h : TwoAtATime W (n + 1) w) (hs : ∀ x, ∑ a, andTheOneAt i w q b x a = m) :
       TwoAtATime W n fun x a => andTheOneAt i w q b x a / m
 
-/-- **Theorem 7 (two at a time are enough).** Let there be single things only at the beginning, with a finite
-list of questions, one at least, and let no question be told by the others: for each of them two ways of a thing
-come about, two at a time, that differ in this question alone. Let all answers come by chance in whatever
-comes about two at a time, and let the second part and the third hold for the single things that come about
+/-- **Theorem 7 (groups of two are enough).** Let there be single things only at the beginning, with a finite
+list of questions, one at least, and let no question be told by the others: for each question let there be two
+ways of one thing that come about in groups of at most two and differ in this question alone. Let all answers
+come by chance in such groups, and let the second part and the third hold for the single things that come about
 so. Then the sentence holds, for groups of any size, and a thing can be in more than one way. -/
 def TwoAtATimeIsEnough : Prop :=
   ∀ (Q : Type) [Fintype Q] [Nonempty Q] (W : Beginning Q), (∀ n, n ≠ 1 → W.groups n = ∅) →
