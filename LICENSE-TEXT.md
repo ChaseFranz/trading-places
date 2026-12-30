@@ -4,4 +4,4 @@ The paper (`paper/`), this repository's `README.md` and the other texts are unde
 
 The proofs (`lean/`) and the programs (`tools/`) are under the Apache License 2.0, see `LICENSE`.
 
-The text, the definitions and the proofs were written by Claude, an AI system made by Anthropic, in work directed by Chase Franz.
+The text, the definitions and the proofs were written by Claude, an AI system made by Anthropic, in work directed by Chase Franz. Codex, an AI system made by OpenAI, mended six places in the text.
