@@ -2,7 +2,7 @@
 
 > **Any two things can trade places in two equal steps, whatever else there is, and in each step what the one gains the other loses.**
 
-**Status.** No person has checked this yet, and it has not been peer reviewed. The text, the definitions and the proofs were written by Claude, an AI system made by Anthropic, in work directed by Chase Franz. The proof assistant [Lean](https://lean-lang.org) has checked the proofs of the theorems. If you find a mistake, please open an issue.
+**Status.** No person has checked this yet, and it has not been peer reviewed. The text, the definitions and the proofs were written by Claude, an AI system made by Anthropic, in work directed by Chase Franz. Codex, an AI system made by OpenAI, mended six places in the text. The proof assistant [Lean](https://lean-lang.org) has checked the proofs of the theorems. If you find a mistake, please open an issue.
 
 Take two things of one kind and let them trade places. Can the trade be done in two equal steps, so that in each step what the one gains the other loses? By a *thing* we mean whatever answers yes or no, by chance, to each of finitely many questions, and what is gained and lost is the chance of a yes. Two coins cannot do it. Quantum things can. This repository holds a paper and a computer-checked proof that **nothing else can, within a frame that is told below.** In which ways any number of the things can be together comes out as well, and so do the complex numbers of each thing by itself. (The words *two equal steps* put in a square root of minus one, but only between two things.)
 

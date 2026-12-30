@@ -1,6 +1,6 @@
 # Trading places in two equal steps
 
-*Draft of 30 December 2026 (UTC). No person has checked it yet, and it has not been peer reviewed. The text, the definitions and the proofs were written by Claude, an AI system made by Anthropic, in work directed by Chase Franz. The proof assistant Lean has checked the proofs of the theorems.*
+*Draft of 30 December 2026 (UTC). No person has checked it yet, and it has not been peer reviewed. The text, the definitions and the proofs were written by Claude, an AI system made by Anthropic, in work directed by Chase Franz. Codex, an AI system made by OpenAI, mended six places in the text. The proof assistant Lean has checked the proofs of the theorems.*
 
 > **Any two things can trade places in two equal steps, whatever else there is, and in each step what the one gains the other loses.**
 

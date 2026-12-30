@@ -10,7 +10,8 @@ abstract: >-
   gains the other loses. A paper and a proof in Lean 4 that just the finite-dimensional quantum systems meet
   this, if tomographic locality, linear steps, an endless supply of systems and some smaller items are put in.
   Text, definitions and proofs were written by Claude, an AI system made by Anthropic, in work directed by
-  the author. No person has checked them yet, and they have not been peer reviewed. The text is under
-  CC BY 4.0, the proofs and programs are under Apache 2.0.
+  the author. Codex, an AI system made by OpenAI, mended six places in the text. No person has checked them
+  yet, and they have not been peer reviewed. The text is under CC BY 4.0, the proofs and programs are under
+  Apache 2.0.
 date-released: "2026-12-30"
 repository-code: "https://github.com/ChaseFranz/trading-places"
