@@ -1,5 +1,7 @@
 # Trading places in two equal steps
 
+New to the subject? [Read the one-page guide](guide/README.md) or [try the four-step example](https://chasefranz.com/projects/trading-places/guide/#trade-demo).
+
 > **Any two things can trade places in two equal steps, whatever else there is, and in each step what the one gains the other loses.**
 
 **Status.** No person has checked this yet, and it has not been peer reviewed. The text, the definitions and the proofs were written by Claude, an AI system made by Anthropic, in work directed by Chase Franz. Codex, an AI system made by OpenAI, mended six places in the text. The proof assistant [Lean](https://lean-lang.org) has checked the proofs of the theorems. If you find a mistake, please open an issue.
@@ -14,6 +16,7 @@ What comes out is known: the ways in which quantum things with finitely many lev
 
 | | |
 | --- | --- |
+| [guide/](guide/) | the short explanation and optional reading notes for the website, written by Codex |
 | [paper/trading-places.md](paper/trading-places.md) | the paper. The same as a page for a browser: [trading-places.html](paper/trading-places.html) (download it and open it) |
 | [lean/TradingPlaces/Statement.lean](lean/TradingPlaces/Statement.lean) | every definition and the exact claims, 419 lines with many comments, and no proof. Whoever trusts Lean and its library Mathlib has to read this one file. |
 | [lean/TradingPlaces/Main.lean](lean/TradingPlaces/Main.lean) | the theorems, each proved in the words of `Statement.lean` |

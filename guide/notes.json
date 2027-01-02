@@ -1,0 +1,74 @@
+[
+  {
+    "section": "abstract",
+    "question": "What does it mean for two things to trade places?",
+    "answer": "Keep the labels left and right fixed. After two presses, every test on the left must give the odds you started with on the right, and vice versa. The puzzle is about exchanging everything you can predict about the two sides."
+  },
+  {
+    "section": "1-the-question",
+    "after": "Slide each coin half",
+    "question": "Why can’t I just slide the coins?",
+    "answer": "Imagine pausing a film halfway through the slide. A little arrow showing which way each coin was moving would let you finish the film. That arrow is extra information. In the coin puzzle all the rule can use is which faces are showing."
+  },
+  {
+    "section": "2-things-ways-and-steps",
+    "after": "A thing can be asked",
+    "question": "What does the paper mean by a “way”?",
+    "answer": "Think of a list of predictions. Prepare the same system many times and try a different test on each batch. The chance of a yes on each test makes up the list. Physicists call that description a state."
+  },
+  {
+    "section": "2-things-ways-and-steps",
+    "after": "Several things are all",
+    "question": "Why keep both answers on the same row?",
+    "answer": "Imagine two piles of paired coin tosses. In one pile the coins always agree. In the other they always disagree. Each coin can still show heads half the time in both piles. Shuffle the right-hand column and you lose the evidence that tells the piles apart."
+  },
+  {
+    "section": "2-things-ways-and-steps",
+    "after": "A step is something",
+    "question": "What do the fixed sums buy us?",
+    "answer": "Suppose a coin toss chooses one of two starting arrangements with equal odds. Apply the step to each arrangement and average the predictions. You must get the same predictions as if you had averaged the starting arrangements first and then applied the step."
+  },
+  {
+    "section": "3-the-three-demands",
+    "question": "What does each side gain or lose?",
+    "answer": "Take one question. If the left side’s chance of yes drops from 100% to 75%, the right side’s must rise by 25 percentage points. This applies to every question on the list. It says nothing about how often the two answers agree."
+  },
+  {
+    "section": "what-is-put-in-besides",
+    "question": "Which assumption is especially important?",
+    "answer": "The paper assumes that recording the answers together, for every choice of local questions, tells us everything about the group. A world with a further property that only a test on the group as a whole could reveal falls outside this argument."
+  },
+  {
+    "section": "an-example-with-numbers",
+    "after": "Take two quantum bits.",
+    "question": "How do I read the numbers in the table?",
+    "answer": "A lean of zero means yes and no are equally likely. A lean of one half means 75% yes and 25% no. Subtract those percentages and you get the lean. The match column does the same subtraction for agreement and disagreement. A match of minus one half means the answers agree only 25% of the time.",
+    "demo": true
+  },
+  {
+    "section": "the-theorems",
+    "after": "Theorem 1 (just the quantum things).",
+    "question": "How close is “as near as one likes”?",
+    "answer": "Pick a target quantum state and a tolerance, however small. The theorem says a preparation can get within that tolerance. A closer match might take many more steps or depend on a very unlikely outcome. Exact preparation in a fixed number of steps is a stronger claim."
+  },
+  {
+    "section": "5-how-it-goes",
+    "question": "What is turning on the dial?",
+    "answer": "Think of the top and bottom of the dial as opposite answers to “which side is more likely to say yes?” A quarter turn puts the hand sideways. There the two sides look alike on their own, but their answers together distinguish right from left. The dial tracks information in the example. Nothing needs to spin in physical space."
+  },
+  {
+    "section": "6-what-it-does-not-say",
+    "question": "Does this explain why nature is quantum?",
+    "answer": "That would require an independent reason for nature to satisfy the starting assumptions. The authors looked for assumptions that recover a known result. The proof establishes what follows when those assumptions hold."
+  },
+  {
+    "section": "7-what-is-known-and-what-is-not",
+    "question": "What is the research question here?",
+    "answer": "The quantum operation itself is familiar. The paper asks whether the ability to perform it, together with the other assumptions, determines the possible states of one system and of any number of them together. The literature discussion compares this route with earlier approaches."
+  },
+  {
+    "section": "8-what-is-checked",
+    "question": "What has the computer checked?",
+    "answer": "Lean checks the logical steps from the formal definitions to the formal conclusions. People still need to judge how well those definitions capture the question, how closely the prose describes the mathematics, and what the result means for physics."
+  }
+]
